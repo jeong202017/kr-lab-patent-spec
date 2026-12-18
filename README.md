@@ -1,5 +1,7 @@
 # kr-lab-patent-spec
 
+> 개인 작업물(실험 단계)입니다. 실제 명세서 작업에서 효과를 확인한 뒤 공개 여부를 정합니다.
+
 대학·연구소 연구실에서 **변리사에게 넘기기 전 특허 명세서 초안(발명설명서)** 을 쓰고 검토하는 Agent Skill입니다. Claude Code, Codex 등 `SKILL.md`를 읽는 에이전트에서 쓸 수 있습니다.
 
 변리사 실무용 스킬(청구항·출원 서류·HLZ)은 이미 공개되어 있습니다. 이 스킬은 그보다 앞 단계, 연구실 학생·연구원이 초안을 다듬고 지도교수 검토를 받는 과정을 다룹니다.
@@ -52,4 +54,4 @@ An agent skill for Korean university/institute labs that draft and review patent
 
 ## License
 
-MIT © 2026 Smart CPS Lab
+MIT © 2026 Chanwoo Jeong (정찬우)
